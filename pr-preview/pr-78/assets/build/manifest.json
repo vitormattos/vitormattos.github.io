@@ -1,6 +1,6 @@
 {
-  "_markdown-CcJnyYDL.js": {
-    "file": "assets/markdown-CcJnyYDL.js",
+  "_markdown-vm_STv2b.js": {
+    "file": "assets/markdown-vm_STv2b.js",
     "name": "markdown"
   },
   "node_modules/leaflet/dist/images/layers-2x.png": {
@@ -16,7 +16,7 @@
     "src": "node_modules/leaflet/dist/images/marker-icon.png"
   },
   "source/_assets/js/media-catalog.js": {
-    "file": "assets/media-catalog-CJ0qXcXH.js",
+    "file": "assets/media-catalog-BrZtYT__.js",
     "name": "media-catalog",
     "src": "source/_assets/js/media-catalog.js",
     "isEntry": true,
@@ -25,7 +25,7 @@
     ]
   },
   "source/_assets/js/media-map.js": {
-    "file": "assets/media-map-BtdysWsi.js",
+    "file": "assets/media-map-DsrlkGtd.js",
     "name": "media-map",
     "src": "source/_assets/js/media-map.js",
     "isDynamicEntry": true,
@@ -39,27 +39,27 @@
     ]
   },
   "source/_assets/js/presentations.js": {
-    "file": "assets/presentations-B57Ap9zk.js",
+    "file": "assets/presentations-BcJ_AgMh.js",
     "name": "presentations",
     "src": "source/_assets/js/presentations.js",
     "isEntry": true,
     "imports": [
-      "_markdown-CcJnyYDL.js"
+      "_markdown-vm_STv2b.js"
     ]
   },
   "source/_assets/js/social-icons.js": {
-    "file": "assets/social-icons-BRXyyWXO.js",
+    "file": "assets/social-icons-BAgogeoH.js",
     "name": "social-icons",
     "src": "source/_assets/js/social-icons.js",
     "isEntry": true
   },
   "source/_assets/js/talk-preview.js": {
-    "file": "assets/talk-preview-B0umaVM-.js",
+    "file": "assets/talk-preview-Cqz_aLhR.js",
     "name": "talk-preview",
     "src": "source/_assets/js/talk-preview.js",
     "isEntry": true,
     "imports": [
-      "_markdown-CcJnyYDL.js"
+      "_markdown-vm_STv2b.js"
     ]
   },
   "source/_assets/scss/main.scss": {
