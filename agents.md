@@ -93,7 +93,8 @@ English is the canonical editorial language. Brazilian Portuguese translations l
 - GitHub Actions must be pinned to immutable commit SHAs with an exact version comment.
 - Dependabot covers Composer, npm and Actions. Stylelint and its recommended SCSS configuration must be upgraded together when their peer dependencies require it.
 - PHP workflows use PHP 8.6 except PHP CS Fixer, which runs on PHP 8.5 until upstream supports PHP 8.6 syntax. Composer resolves dependencies against PHP 8.5.0 for both runtimes. Node.js workflows use Node.js 26 LTS and install from the committed npm lockfile using npm ci.
-- Temporary npm overrides for the Blade formatter resolve patched glob and minimatch versions; remove them when upstream constraints admit the patched releases.
+- A temporary npm override makes `blade-formatter` resolve a patched glob version; remove it when its upstream constraint admits the patched releases.
+- `sass-embedded` stays on 1.x because Vite 8 declares `^1.70.0` as its peer range. Dependabot ignores its major updates; remove that rule when Vite accepts Sass 2.
 - `SITE_BUILD_DIR` and `EXPECTED_BASE_URL` make tests preview-aware.
 - Tests are contract/regression tests for behavior and business invariants, not a coverage target. New presentation behavior must ship with tests that would fail if its rule is broken.
 - `data/talks.php` is validated in tests: slugs, dates, URLs/root-relative paths, event modes and country codes must remain structurally valid.

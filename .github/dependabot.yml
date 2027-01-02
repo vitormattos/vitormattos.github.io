@@ -11,9 +11,6 @@ updates:
       time: "09:00"
       timezone: America/Sao_Paulo
     open-pull-requests-limit: 10
-    labels:
-      - dependencies
-      - composer
 
   - package-ecosystem: npm
     directory: /
@@ -28,9 +25,10 @@ updates:
         patterns:
           - "stylelint"
           - "stylelint-config-*"
-    labels:
-      - dependencies
-      - npm
+    ignore:
+      # Vite 8 only accepts sass-embedded 1.x as a peer dependency.
+      - dependency-name: "sass-embedded"
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: npm
     directory: /scripts/slides
@@ -39,9 +37,6 @@ updates:
       day: monday
       time: "09:10"
       timezone: America/Sao_Paulo
-    labels:
-      - dependencies
-      - npm
 
   - package-ecosystem: github-actions
     directory: /
@@ -51,6 +46,3 @@ updates:
       time: "09:15"
       timezone: America/Sao_Paulo
     open-pull-requests-limit: 10
-    labels:
-      - dependencies
-      - github-actions
