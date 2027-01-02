@@ -1,30 +1,30 @@
 {
-  "_markdown-CcJnyYDL.js": {
-    "file": "assets/markdown-CcJnyYDL.js",
+  "_markdown-vm_STv2b.js": {
+    "file": "assets/markdown-vm_STv2b.js",
     "name": "markdown"
   },
   "source/_assets/js/presentations.js": {
-    "file": "assets/presentations-B57Ap9zk.js",
+    "file": "assets/presentations-BcJ_AgMh.js",
     "name": "presentations",
     "src": "source/_assets/js/presentations.js",
     "isEntry": true,
     "imports": [
-      "_markdown-CcJnyYDL.js"
+      "_markdown-vm_STv2b.js"
     ]
   },
   "source/_assets/js/social-icons.js": {
-    "file": "assets/social-icons-BRXyyWXO.js",
+    "file": "assets/social-icons-BAgogeoH.js",
     "name": "social-icons",
     "src": "source/_assets/js/social-icons.js",
     "isEntry": true
   },
   "source/_assets/js/talk-preview.js": {
-    "file": "assets/talk-preview-B0umaVM-.js",
+    "file": "assets/talk-preview-Cqz_aLhR.js",
     "name": "talk-preview",
     "src": "source/_assets/js/talk-preview.js",
     "isEntry": true,
     "imports": [
-      "_markdown-CcJnyYDL.js"
+      "_markdown-vm_STv2b.js"
     ]
   },
   "source/_assets/scss/main.scss": {
